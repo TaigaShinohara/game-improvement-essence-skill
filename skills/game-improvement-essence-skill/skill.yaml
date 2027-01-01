@@ -1,5 +1,5 @@
 name: "game_improvement_essence"
 title: "Game Improvement Essence"
-description: "「このゲームを面白くして」から作品の狙いを読み、本質6条件と体験6観点で原因を切り分け、改善と比較検証まで行う。企画・診断・レビューのみの依頼にも対応。"
+description: "「このゲームを面白くして」から作品固有の面白さと習熟後の遊びを読み、異なる案を試作・比較し、実装と検証まで進む。企画・レビューのみの依頼も区別する。"
 category: "Game Design"
 include_in_prompt: true

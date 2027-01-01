@@ -1,6 +1,6 @@
 interface:
   display_name: "ゲーム改良の本質とプレイヤー体験"
-  short_description: "作品の狙いを読み、面白さを引き出す変更を実装して前後を比べる"
+  short_description: "作品の面白さを読み、異なる遊びを試作して習熟後まで比較・改善する"
   default_prompt: "$game-improvement-essence-skill このゲームを面白くして。"
 
 policy:
