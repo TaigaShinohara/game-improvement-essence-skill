@@ -1,5 +1,0 @@
-name: "game_improvement_essence"
-title: "Game Improvement Essence"
-description: "ゲームを改良・企画・レビューするためのスキル。本質は「面白さが成立する6条件」（決断／納得できる情報提示／差（コントラスト）／喪失と不足／プレイヤーの発見と手柄／再挑戦の速さ）であり、個別メカニクス（Risk and Reward、3択、シナジーなど20例）はその具体例としてだけ使う。診断→直す条件は最大2つ→具体例を自作に調整→失敗条件を先に書く→実プレイで再点検、という手順と、全部入り・数値の丸写し・中毒性の目的化を禁じるアンチパターンを収録。出典は @gognaa の X ポスト（20 game design tricks）で、本質6条件への抽出はユーザーとの議論による再構成。"
-category: "Game Design"
-include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "game_improvement_essence"
+title: "Game Improvement Essence"
+description: "「このゲームを面白くして」から作品の狙いを読み、本質6条件と体験6観点で原因を切り分け、改善と比較検証まで行う。企画・診断・レビューのみの依頼にも対応。"
+category: "Game Design"
+include_in_prompt: true
