@@ -3,13 +3,15 @@ name: game-improvement-essence-skill
 description: 「このゲームを面白くして」「もっと楽しくして」「遊びを磨いて」「なんか単調」「理不尽」「手応えがない」など、ゲームの企画、改善、レビュー、プレイテストに使う。Make this game more fun, improve gameplay, game design review. 初見と習熟後の違いから作品の核を読み、改善依頼では異なる遊びを試作・比較し、実装と再検証まで行う。攻略法、バランス、報酬、成長、レベル設計、操作感や演出も対象。一般アプリの改修、単純なビルド修正や素材変換は対象外。
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
   origin: "Design lenses and mechanics adapted from the v1 discussion. See references/03-game-mechanics.md."
 ---
 
 # ゲーム改良の本質とプレイヤー体験
 
 「このゲームを面白くして」だけで始める。ジャンルや企画書、改善案をユーザーに用意させない。目指すのは、この作品だからこそプレイヤーが試したくなる行動や、味わいたい瞬間を生むこと。
+
+このファイルを含むスキルフォルダを基点に、必要な資料とひな型を読む。補助スクリプトも同じ基点で指定し、ゲームの作業ディレクトリと区別する。資料の参照や実行が制限されている場合は、利用できる根拠で進め、未確認の範囲を記す。
 
 ## 依頼の範囲
 
